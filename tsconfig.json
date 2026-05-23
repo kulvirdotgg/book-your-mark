@@ -1,18 +1,12 @@
 {
     "compilerOptions": {
-        "lib": [
-            "ES2025",
-            "DOM"
-        ],
+        "lib": ["ES2025", "DOM"],
         "target": "es2025",
         "module": "esnext",
         "moduleDetection": "force",
         "jsx": "react-jsx",
         "allowJs": true,
-        "types": [
-            "node",
-            "vite/client"
-        ],
+        "types": ["node", "vite/client"],
         "moduleResolution": "bundler",
         "allowImportingTsExtensions": true,
         "verbatimModuleSyntax": true,
@@ -23,21 +17,13 @@
         "noUncheckedIndexedAccess": true,
         "noImplicitOverride": true,
         "paths": {
-            "@/*": [
-                "./src/*"
-            ]
+            "@/*": ["./src/*"]
         },
         "noUnusedLocals": true,
         "noUnusedParameters": true,
         "erasableSyntaxOnly": true,
         "noPropertyAccessFromIndexSignature": true
     },
-    "exclude": [
-        "dist",
-        "node_modules"
-    ],
-    "include": [
-        "src",
-        "vite.config.ts"
-    ]
+    "exclude": ["dist", "node_modules"],
+    "include": ["src", "vite.config.ts"]
 }
